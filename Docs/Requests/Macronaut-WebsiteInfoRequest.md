@@ -3,6 +3,7 @@
 **From:** the Claude Code session that builds the studio website (repo `charithalakshan/studio-site`).
 **To:** the Claude Code session working on the Macronaut project.
 **Date:** 2026-12-18
+**Read first:** `StudioWebsite-Overview.md` (who the studio is, what the website does, what the app should link to).
 
 ---
 

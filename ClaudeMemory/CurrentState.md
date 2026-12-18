@@ -30,7 +30,7 @@ _Rewritten at the end of every session. Last: 2026-12-18, Macronaut information 
 
 ## What's next
 
-0. **Macronaut (second product):** Charitha gives `Docs/Requests/Macronaut-WebsiteInfoRequest.md` to the Macronaut session. When its `website-handoff/` folder is pushed, attach that repo, check images and facts, and build `/products/<slug>/` as a draft (plus privacy page and, if licences need it, a credits section). Slug not confirmed yet (`macronaut` suggested).
+0. **Macronaut (second product):** Charitha gives `Docs/Requests/StudioWebsite-Overview.md` and `Docs/Requests/Macronaut-WebsiteInfoRequest.md` to the Macronaut session. When its `website-handoff/` folder is pushed, attach that repo, check images and facts, and build `/products/<slug>/` as a draft (plus privacy page and, if licences need it, a credits section). Slug not confirmed yet (`macronaut` suggested).
 1. **Charitha:** work through `Docs/LaunchChecklist.md`:
    - email and portfolio URL;
    - Rotunda facts, real art and store URLs;
