@@ -1,6 +1,6 @@
 # Current State
 
-_Rewritten at the end of every session. Last: 2026-10-08, hero redesign (full-bleed render with poster)._
+_Rewritten at the end of every session. Last: 2026-12-18, Macronaut information request._
 
 ## What works
 
@@ -30,6 +30,7 @@ _Rewritten at the end of every session. Last: 2026-10-08, hero redesign (full-bl
 
 ## What's next
 
+0. **Macronaut (second product):** Charitha gives `Docs/Requests/Macronaut-WebsiteInfoRequest.md` to the Macronaut session. When its `website-handoff/` folder is pushed, attach that repo, check images and facts, and build `/products/<slug>/` as a draft (plus privacy page and, if licences need it, a credits section). Slug not confirmed yet (`macronaut` suggested).
 1. **Charitha:** work through `Docs/LaunchChecklist.md`:
    - email and portfolio URL;
    - Rotunda facts, real art and store URLs;
@@ -58,6 +59,7 @@ _Rewritten at the end of every session. Last: 2026-10-08, hero redesign (full-bl
 
 ## Known issues / notes
 
+- `Docs/HowTo/AddProduct.md` asks for a 21:9 hero, but every crop on the site is 16:9 (plus 1.91:1 social). Update it to 16:9 when building the Macronaut page.
 - Path tracer frame times on real GPUs are unmeasured; only SwiftShader is available here.
 - Hero pictures come from `scripts/render-hero-images.mjs` (the poster takes about 45 min on the CPU). Re-run it after any change to the scene, `BAND` or tone mapping.
 - Screens wider than 12:5 get a hero taller than the screen (by design, so the crop never cuts the spheres). Under 36rem tall the hero also grows past the fold.

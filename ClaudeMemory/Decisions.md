@@ -176,3 +176,9 @@ Newest last. Format: date — decision. Options considered. Reason.
 - **Live canvas:** sized to the picture's shown width (dpr ≤ 2), capped at 1320×550 (0.73 MP, up from 0.55 MP because the frame is fixed and nothing runs until asked). The 1/16 spp stage images are rendered at that same size so their noise matches.
 - **Breakpoint:** the overlay layout needs `min-width: 47.5rem` and a landscape viewport (`min-aspect-ratio: 4/3`); 768×1024 therefore uses the stacked layout.
 - **Reason:** Charitha's hero review, option C: open on a finished image, render live only on request, no jumps, no cropped spheres.
+
+## 2026-12-18 — Product info comes from the product's own session
+
+- **Decision:** facts for a new product page are requested from the Claude Code session that works on that product, through a written request in `Docs/Requests/`. The answers come back as a `website-handoff/` folder pushed to that product's repo (answers file, `images/`, `licences/`), which this session attaches and reads.
+- **Hero spec for new products:** 16:9, 2560×1440 preferred, 1920×1080 minimum, no text, subject in the central 80%. Every page crop is 16:9 and the social image is 1.91:1, so a 21:9 hero (AddProduct.md) loses its sides. AddProduct.md still says 21:9; fix it when Macronaut's page is built.
+- **Reason:** that session has the code, manifests and assets, so privacy and licence facts come from the source, not memory.

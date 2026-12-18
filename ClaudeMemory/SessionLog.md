@@ -192,3 +192,9 @@ Append one entry per session. Newest last.
   - Lighthouse mobile and desktop 100/100/100/100, LCP element = poster (mobile LCP 1.7 s, TBT 0, CLS 0). axe 0 violations (poster and stage states, 390 and 1366).
   - `npm run check` 0/0/0, build without warnings.
 - **Note:** at default WebP quality the poster fell under Chrome's low-entropy LCP cut-off on large screens; quality 90 fixes it.
+
+## 2026-12-18 — Macronaut: information request for the product page
+
+- **Asked:** a Markdown request Charitha can give to the Macronaut project's Claude Code session, listing everything the website needs (images, description, licensing, everything).
+- **Done:** `Docs/Requests/Macronaut-WebsiteInfoRequest.md`: answer rules (facts only, `UNKNOWN (who)`, cite sources), handoff folder layout, sections for identity, platforms, price, stores, images (hero 16:9 ≥1920×1080, no text, safe area for the 1.91:1 social crop; 3–8 screenshots; trailer ID; rights), description and features, system requirements, privacy facts for the policy, licensing (own licence, EULA, third-party notices, attribution and source-offer duties), ratings/accessibility, support, placement, and a fill-in answer template.
+- **No code changed.**
