@@ -28,6 +28,19 @@ const d = product.data;
       )
     }
     {
+      rows === 'full' && d.licence && (
+        <tr><th scope="row">Licence</th><td>{d.licence}</td></tr>
+      )
+    }
+    {
+      rows === 'full' && d.sourceCodeUrl && (
+        <tr>
+          <th scope="row">Source</th>
+          <td><a href={d.sourceCodeUrl}>Source code<span class="visually-hidden"> of {d.title}</span></a></td>
+        </tr>
+      )
+    }
+    {
       rows === 'full' && d.hasPrivacyPolicy && (
         <tr>
           <th scope="row">Privacy</th>

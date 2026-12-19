@@ -61,7 +61,7 @@ export function productJsonLd(p: Product, pageUrl: string, image: SocialImage) {
     description: d.summary,
     url: pageUrl,
     image: absolute(image.src),
-    applicationCategory: JSON_LD_CATEGORY[d.type],
+    applicationCategory: d.applicationCategory ?? JSON_LD_CATEGORY[d.type],
     operatingSystem: d.platforms.join(', '),
     ...(d.type === 'game' ? { gamePlatform: d.platforms } : {}),
     ...(d.releaseDate ? { datePublished: d.releaseDate.toISOString().slice(0, 10) } : {}),

@@ -8,9 +8,15 @@ interface Props {
 }
 const { images } = Astro.props;
 const total = pad2(images.length);
+/** Phone captures (all portrait) get a narrow grid and keep their own shape; landscape shots are 16:9 tiles. */
+const portrait = images.every((img) => img.src.height > img.src.width);
+const sizes = portrait
+  ? '(min-width: 64rem) 14rem, (min-width: 40rem) 30vw, 45vw'
+  : '(min-width: 64rem) 22rem, (min-width: 40rem) 50vw, 100vw';
+const widths = portrait ? [320, 480, 720] : [480, 800, 1200];
 ---
 
-<ul class="gallery" role="list">
+<ul class:list={['gallery', { 'gallery--portrait': portrait }]} role="list">
   {
     images.map((img, i) => (
       <li>
@@ -19,7 +25,7 @@ const total = pad2(images.length);
             <Image
               src={img.src}
               alt={img.alt}
-              {...responsive(img.src, [480, 800, 1200], '(min-width: 64rem) 22rem, (min-width: 40rem) 50vw, 100vw')}
+              {...responsive(img.src, widths, sizes)}
             />
             <span class="visually-hidden">(open full size)</span>
           </a>
@@ -62,5 +68,31 @@ const total = pad2(images.length);
     width: 100%;
     height: 100%;
     object-fit: cover;
+  }
+
+  /* Portrait: 2, 3 or 4 columns, no crop. */
+  .gallery--portrait {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  @media (min-width: 40rem) {
+    .gallery--portrait {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 64rem) {
+    .gallery--portrait {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+
+  .gallery--portrait .gallery-link {
+    aspect-ratio: auto;
+  }
+
+  .gallery--portrait .gallery-link :global(img) {
+    height: auto;
   }
 </style>
