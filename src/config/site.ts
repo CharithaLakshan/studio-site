@@ -12,7 +12,7 @@ export const site = {
   /** Home hero headline (h1). First person, short. */
   headline: 'I make things to play, watch and use.',
   /** One line under the headline. Also the default meta description, home title and footer line. */
-  tagline: 'Games, VR apps and tools, made by one person in Sri Lanka.',
+  tagline: 'Games, VR apps and tools, made by one person.',
 
   owner: {
     name: 'M. Charitha Lakshan',
