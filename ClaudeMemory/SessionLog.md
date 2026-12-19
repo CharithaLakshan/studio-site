@@ -199,3 +199,18 @@ Append one entry per session. Newest last.
 - **Done:** `Docs/Requests/Macronaut-WebsiteInfoRequest.md`: answer rules (facts only, `UNKNOWN (who)`, cite sources), handoff folder layout, sections for identity, platforms, price, stores, images (hero 16:9 ≥1920×1080, no text, safe area for the 1.91:1 social crop; 3–8 screenshots; trailer ID; rights), description and features, system requirements, privacy facts for the policy, licensing (own licence, EULA, third-party notices, attribution and source-offer duties), ratings/accessibility, support, placement, and a fill-in answer template.
 - **No code changed.**
 - **Follow-up (same day):** added `Docs/Requests/StudioWebsite-Overview.md` for the Macronaut session: the studio (name, owner, links, temporary name), what the website is and its URLs, how product pages behave, look and voice, and what the app should do (one constants file for studio values and the base URL, no temporary name in permanent IDs such as the Android package or Unity Company Name, in-app privacy and licence links, matching copyright line, keep privacy policy in step). The request file now points to it.
+
+## 2026-12-19 — Macronaut product page from the handoff
+
+- **Asked:** Charitha uploaded the Macronaut session's `website-handoff` zip ("everything is good") and asked to update the website with it.
+- **Done:**
+  - `src/content/products/macronaut.md`: released free Android app, GitHub Releases as the primary (only) store, 8 features, minimum requirements, licence and source, `HealthApplication`. Featured, order 1. Body from handoff section 6, first person, with limits and the health note.
+  - `src/content/product-privacy/macronaut.md` from handoff section 8 (collects nothing, no network, no permissions, scan photos deleted, Android backup off).
+  - Images: `src/assets/products/macronaut/` hero 2560×1440 and 8 portrait screenshots 1080×2400 (icons not added; the site has no use for them yet).
+  - Schema: optional `licence`, `sourceCodeUrl` (Licence and Source rows in the spec table) and `applicationCategory` (JSON-LD override).
+  - `Gallery.astro`: all-portrait sets use a 2/3/4-column uncropped phone grid.
+  - `site.ts` tagline: "in Sri Lanka" removed, to match the app (Charitha's change, reported in the handoff). `owner.location` unchanged.
+  - Rotunda: no longer featured, order 2.
+  - The handoff answers kept as `Docs/Requests/Macronaut-Handoff.md`. Docs: ContentModel, AddProduct (hero now 16:9, 2560×1440), DesignSystem (gallery), sample template.
+- **Verified:** `npm run check` 0/0/0, build clean; axe 0 violations on home, products, Macronaut, its privacy page and Rotunda at 390 and 1366; no horizontal scroll; product page checked by screenshot at 1366 and 390; featured card at 1024/1366/1920 (side phones trimmed in the near-square crop, centre phone whole). JSON-LD: `HealthApplication`, `Offer` price 0.
+- **Not run:** Lighthouse.

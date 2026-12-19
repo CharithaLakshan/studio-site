@@ -182,3 +182,14 @@ Newest last. Format: date — decision. Options considered. Reason.
 - **Decision:** facts for a new product page are requested from the Claude Code session that works on that product, through a written request in `Docs/Requests/`. The answers come back as a `website-handoff/` folder pushed to that product's repo (answers file, `images/`, `licences/`), which this session attaches and reads.
 - **Hero spec for new products:** 16:9, 2560×1440 preferred, 1920×1080 minimum, no text, subject in the central 80%. Every page crop is 16:9 and the social image is 1.91:1, so a 21:9 hero (AddProduct.md) loses its sides. AddProduct.md still says 21:9; fix it when Macronaut's page is built.
 - **Reason:** that session has the code, manifests and assets, so privacy and licence facts come from the source, not memory.
+
+## 2026-12-19 — Macronaut page choices
+
+- **Slug `macronaut`**, confirmed by Charitha's approval of the handoff ("everything is good"). App 2.4 already builds links to it.
+- **Featured: Macronaut, order 1; Rotunda order 2.** Reason: Macronaut is released with real art; Rotunda is in development with placeholders. One-line flip in the two Markdown files. Charitha didn't decide this explicitly.
+- **Tagline (product):** handoff option 2, "An offline nutrition and training tracker for Android, with no account.", the plainest of the three.
+- **Site tagline** drops "in Sri Lanka" to match the app's studio credit (handoff: Charitha's change of 2026-12-19).
+- **Left off the page:** AI-assisted development disclosure and future plans (both `UNKNOWN (ask Charitha)` in the handoff); Google Play (not submitted); F-Droid (not planned).
+- **New optional fields** `licence`, `sourceCodeUrl`, `applicationCategory` rather than putting licence facts only in prose. JSON-LD gets no `codeRepository`: it isn't a `SoftwareApplication` property.
+- **Portrait screenshots** keep their shape in a phone grid when every screenshot is portrait; mixed sets stay 16:9 tiles.
+- **Hero spec is now 16:9 (2560×1440)** in AddProduct and ContentModel, replacing 21:9.

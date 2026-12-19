@@ -1,9 +1,11 @@
 # Current State
 
-_Rewritten at the end of every session. Last: 2026-12-18, Macronaut information request._
+_Rewritten at the end of every session. Last: 2026-12-19, Macronaut product page._
 
 ## What works
 
+- **Two products:** Macronaut (released, free, Android, GitHub Releases, featured, order 1, with privacy page) and Rotunda (in development, placeholders, order 2). Macronaut's facts come from `Docs/Requests/Macronaut-Handoff.md` (version 2.4).
+- **Optional product fields** `licence`, `sourceCodeUrl`, `applicationCategory`; the gallery shows all-portrait screenshot sets as an uncropped phone grid.
 - **Final design "Converge"** is on every page: Home, Products (grouped by platform), product storefront, product privacy, About, Privacy, 404, sitemap, robots.txt.
 - **Stage 3 audit passed** (report: `Docs/Reviews/Stage3-Review.md`):
   - Lighthouse mobile 100/100/100/100 on every page;
@@ -30,7 +32,7 @@ _Rewritten at the end of every session. Last: 2026-12-18, Macronaut information 
 
 ## What's next
 
-0. **Macronaut (second product):** Charitha gives `Docs/Requests/StudioWebsite-Overview.md` and `Docs/Requests/Macronaut-WebsiteInfoRequest.md` to the Macronaut session. When its `website-handoff/` folder is pushed, attach that repo, check images and facts, and build `/products/<slug>/` as a draft (plus privacy page and, if licences need it, a credits section). Slug not confirmed yet (`macronaut` suggested).
+0. **Macronaut:** live in the next deploy. When the app or its facts change, the Macronaut session updates its handoff and Charitha brings it here. Its privacy page must change before any app version that adds network, analytics or permissions.
 1. **Charitha:** work through `Docs/LaunchChecklist.md`:
    - email and portfolio URL;
    - Rotunda facts, real art and store URLs;
@@ -46,6 +48,7 @@ _Rewritten at the end of every session. Last: 2026-12-18, Macronaut information 
 
 ## Needs Charitha's input (`grep -rn "TODO(charitha)" src`)
 
+- Macronaut: confirm featuring it over Rotunda; whether to disclose AI-assisted development; Google Play (not submitted).
 - `site.ts`: `email`, `portfolioUrl`; confirm the tagline.
 - Rotunda:
   - pricing model and price;
@@ -59,7 +62,6 @@ _Rewritten at the end of every session. Last: 2026-12-18, Macronaut information 
 
 ## Known issues / notes
 
-- `Docs/HowTo/AddProduct.md` asks for a 21:9 hero, but every crop on the site is 16:9 (plus 1.91:1 social). Update it to 16:9 when building the Macronaut page.
 - Path tracer frame times on real GPUs are unmeasured; only SwiftShader is available here.
 - Hero pictures come from `scripts/render-hero-images.mjs` (the poster takes about 45 min on the CPU). Re-run it after any change to the scene, `BAND` or tone mapping.
 - Screens wider than 12:5 get a hero taller than the screen (by design, so the crop never cuts the spheres). Under 36rem tall the hero also grows past the fold.
