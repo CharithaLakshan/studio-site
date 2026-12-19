@@ -48,7 +48,7 @@ _Rewritten at the end of every session. Last: 2026-12-19, Macronaut product page
 
 ## Needs Charitha's input (`grep -rn "TODO(charitha)" src`)
 
-- Macronaut: confirm featuring it over Rotunda; whether to disclose AI-assisted development; Google Play (not submitted).
+- Macronaut: whether to disclose AI-assisted development; Google Play (not submitted).
 - `site.ts`: `email`, `portfolioUrl`; confirm the tagline.
 - Rotunda:
   - pricing model and price;

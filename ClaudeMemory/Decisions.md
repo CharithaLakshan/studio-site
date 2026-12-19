@@ -186,7 +186,7 @@ Newest last. Format: date — decision. Options considered. Reason.
 ## 2026-12-19 — Macronaut page choices
 
 - **Slug `macronaut`**, confirmed by Charitha's approval of the handoff ("everything is good"). App 2.4 already builds links to it.
-- **Featured: Macronaut, order 1; Rotunda order 2.** Reason: Macronaut is released with real art; Rotunda is in development with placeholders. One-line flip in the two Markdown files. Charitha didn't decide this explicitly.
+- **Featured: Macronaut, order 1; Rotunda order 2.** Reason: Macronaut is released with real art; Rotunda is in development with placeholders. One-line flip in the two Markdown files. Confirmed by Charitha on 2026-12-19.
 - **Tagline (product):** handoff option 2, "An offline nutrition and training tracker for Android, with no account.", the plainest of the three.
 - **Site tagline** drops "in Sri Lanka" to match the app's studio credit (handoff: Charitha's change of 2026-12-19).
 - **Left off the page:** AI-assisted development disclosure and future plans (both `UNKNOWN (ask Charitha)` in the handoff); Google Play (not submitted); F-Droid (not planned).
