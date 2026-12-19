@@ -21,14 +21,17 @@ One Markdown file per product. The frontmatter follows the schema below. The Mar
 | `featured` | boolean | no (default `false`) | The first featured product by `order` is shown on Home. |
 | `draft` | boolean | no (default `false`) | `true` = validated but never built (no page, no card, no sitemap entry). |
 | `releaseDate` | date `YYYY-MM-DD` | no | Only when public. Specs table and JSON-LD. |
-| `heroImage` | `{ src, alt }` | yes | `src` is relative to the Markdown file, inside `src/assets/products/<slug>/`. `alt` is required. Ideal 2100×900 (21:9). It is cropped to 16:9 (cards, product page) and to about square (featured card on desktop), so keep the subject central. |
-| `screenshots` | list of `{ src, alt }` | no (default `[]`) | 16:9 recommended. |
+| `heroImage` | `{ src, alt }` | yes | `src` is relative to the Markdown file, inside `src/assets/products/<slug>/`. `alt` is required. Ideal 2560×1440 (16:9), at least 1200×630 (the build fails below that). It is shown at 16:9 (cards, product page), cropped to 1.91:1 for the social image and to about square on the desktop featured card, so keep the subject central. No text in the image. |
+| `screenshots` | list of `{ src, alt }` | no (default `[]`) | 16:9, shown as cropped 16:9 tiles. If **every** screenshot is portrait (phone captures, e.g. 1080×2400), the gallery switches to a 2/3/4-column phone grid and shows them uncropped. |
 | `trailerYouTubeId` | 11-character ID | no | The ID only, not a URL. Loaded only on click. |
 | `storeLinks` | map of store key → URL | no (default `{}`) | **Live** store pages. Keys: `steam`, `metaHorizon`, `googlePlay`, `itch`, `github`, `website`. Every value must be a full URL. |
 | `plannedStores` | list of store keys | no (default `[]`) | Stores without a page yet. Each shows as a disabled "Coming soon" button until a URL is added to `storeLinks` (then it is live, even if still listed here). |
 | `primaryStore` | store key | no | The live store that gets the big first button. Must have a URL. Default: the first live store in key order (Steam, Meta Horizon Store, Google Play, itch.io, GitHub, website). |
 | `systemRequirements` | `{ minimum: {label: value}, recommended?: {label: value} }` | no | Free-form rows, rendered as a table. |
 | `hasPrivacyPolicy` | boolean | no (default `false`) | `true` requires `src/content/product-privacy/<slug>.md`, otherwise the build fails. |
+| `licence` | string, ≤40 chars | no | SPDX ID or short text, e.g. `GPL-3.0-or-later`. Adds a Licence row to the specs. |
+| `sourceCodeUrl` | URL | no | Public source for open-source products. Adds a Source row to the specs. |
+| `applicationCategory` | string `…Application` | no | schema.org category for JSON-LD, e.g. `HealthApplication`. Default follows `type` (app → `MultimediaApplication`). |
 | `order` | integer | no (default `100`) | Lower comes first. Ties sort by title. |
 
 ### Price label (`priceLabel()` in `src/lib/products.ts`)

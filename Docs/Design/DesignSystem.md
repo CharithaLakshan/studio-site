@@ -104,7 +104,7 @@ All components live in `src/components/`.
 | **StatusBadge** | Mono uppercase label after a four-square gauge filled to the stage: concept 1, in development 2, early access 3, released 4 (cobalt). |
 | **SpecTable** | `.spec-table`: mono uppercase row headers, 1px ink rules. Rows: Type, Platforms, Price, Status, plus Release and Privacy in `full` mode. |
 | **FeatureList** | `ol`; each row has a cobalt mono index (01, 02 …), `--step-1` text and a 1px rule. |
-| **Gallery** | `auto-fill, minmax(16rem, 1fr)` grid of 16:9 thumbnails with 2px ink borders, each linking to the full image, with a `01 / 03` mono caption. |
+| **Gallery** | `auto-fill, minmax(16rem, 1fr)` grid of 16:9 thumbnails with 2px ink borders, each linking to the full image, with a `01 / 03` mono caption. When every image is portrait (phone captures): 2 / 3 / 4 columns (from 40rem / 64rem), images at their own ratio, no crop. |
 | **Trailer** | 16:9 poster with 2px ink border and a primary "Play the … trailer" button. It is a real youtube.com link; with JS a click swaps in a youtube-nocookie iframe. Nothing loads from YouTube before the click. |
 | **SystemRequirements** | `.spec-table` with Minimum and Recommended columns; scrolls sideways on narrow screens. |
 | **Buttons** | `.button`: square, 2px ink border, mono uppercase `--step--1`, 44px tall. Hover inverts to an ink fill. `.button--primary`: ink fill, paper text, cobalt print shadow. |

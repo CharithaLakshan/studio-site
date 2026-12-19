@@ -48,6 +48,12 @@ const products = defineCollection({
           .object({ minimum: requirementRows, recommended: requirementRows.optional() })
           .optional(),
         hasPrivacyPolicy: z.boolean().default(false),
+        /** Licence as an SPDX ID or short text, e.g. "GPL-3.0-or-later". Shown in the specs. */
+        licence: z.string().min(1).max(40).optional(),
+        /** Public source code, for open-source products. Shown in the specs. */
+        sourceCodeUrl: z.url().optional(),
+        /** schema.org applicationCategory for JSON-LD, e.g. "HealthApplication". Default follows type. */
+        applicationCategory: z.string().regex(/^[A-Z][A-Za-z]+Application$/).optional(),
         order: z.number().int().default(100),
       })
       .refine((d) => !d.primaryStore || d.storeLinks[d.primaryStore], {

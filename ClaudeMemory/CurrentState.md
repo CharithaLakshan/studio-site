@@ -1,9 +1,11 @@
 # Current State
 
-_Rewritten at the end of every session. Last: 2026-10-08, hero redesign (full-bleed render with poster)._
+_Rewritten at the end of every session. Last: 2026-12-19, Macronaut product page._
 
 ## What works
 
+- **Two products:** Macronaut (released, free, Android, GitHub Releases, featured, order 1, with privacy page) and Rotunda (in development, placeholders, order 2). Macronaut's facts come from `Docs/Requests/Macronaut-Handoff.md` (version 2.4).
+- **Optional product fields** `licence`, `sourceCodeUrl`, `applicationCategory`; the gallery shows all-portrait screenshot sets as an uncropped phone grid.
 - **Final design "Converge"** is on every page: Home, Products (grouped by platform), product storefront, product privacy, About, Privacy, 404, sitemap, robots.txt.
 - **Stage 3 audit passed** (report: `Docs/Reviews/Stage3-Review.md`):
   - Lighthouse mobile 100/100/100/100 on every page;
@@ -30,6 +32,7 @@ _Rewritten at the end of every session. Last: 2026-10-08, hero redesign (full-bl
 
 ## What's next
 
+0. **Macronaut:** live in the next deploy. When the app or its facts change, the Macronaut session updates its handoff and Charitha brings it here. Its privacy page must change before any app version that adds network, analytics or permissions.
 1. **Charitha:** work through `Docs/LaunchChecklist.md`:
    - email and portfolio URL;
    - Rotunda facts, real art and store URLs;
@@ -45,6 +48,7 @@ _Rewritten at the end of every session. Last: 2026-10-08, hero redesign (full-bl
 
 ## Needs Charitha's input (`grep -rn "TODO(charitha)" src`)
 
+- Macronaut: whether to disclose AI-assisted development; Google Play (not submitted).
 - `site.ts`: `email`, `portfolioUrl`; confirm the tagline.
 - Rotunda:
   - pricing model and price;

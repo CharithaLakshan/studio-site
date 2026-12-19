@@ -41,6 +41,9 @@ systemRequirements: # optional; rows are free-form label: value
     Processor: Example CPU
     Memory: 16 GB RAM
 hasPrivacyPolicy: true # needs src/content/product-privacy/sample-product.md
+licence: MIT # optional: SPDX ID, shown in the specs
+sourceCodeUrl: https://github.com/example/sample-product # optional: open-source products
+# applicationCategory: GameApplication # optional JSON-LD category; default follows type
 order: 100 # lower comes first
 ---
 

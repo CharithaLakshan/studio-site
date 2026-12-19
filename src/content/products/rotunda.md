@@ -15,7 +15,7 @@ features:
   - Supports mono and stereoscopic video.
   - Decodes video with its own FFmpeg-based decoders.
   - Built in Unity for Windows PC VR.
-featured: true
+featured: false
 draft: false
 # releaseDate: TODO(charitha): add once a date is public.
 heroImage:
@@ -36,7 +36,7 @@ plannedStores:
   - metaHorizon
 # systemRequirements: TODO(charitha): add minimum (and recommended) PC and headset requirements.
 hasPrivacyPolicy: false # TODO(charitha): Meta requires a privacy policy URL. Write src/content/product-privacy/rotunda.md, then set true.
-order: 1
+order: 2
 ---
 
 Rotunda is a video player for PC VR. It plays 360° video that surrounds you, 180° video that fills your view, and ordinary flat video on a screen in front of you. Each of these works in mono or in stereo.
